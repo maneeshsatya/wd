@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: linear-gradient(135deg, #eef2f7 0%, #f8fafc 50%, #fdf4e7 100%);
+      background-attachment: fixed;
+      color: #1f2937;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 15px;
+      margin-bottom: 40px;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #1f2937;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: #b83a1b;
+    }
+    section, footer {
+      background-color: rgba(255, 255, 255, 0.78);
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      font-size: 36px;
+      margin: 0 0 10px 0;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 0 0 20px 0;
+    }
+    .about-box {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .about-box img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+    }
+    .project {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+    .project:last-child {
+      margin-bottom: 0;
+    }
+    .project img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+    }
+    .project h3 {
+      margin: 0 0 5px 0;
+    }
+    .project p {
+      margin: 0 0 8px 0;
+      color: #4b5563;
+    }
+    a.btn {
+      color: #b83a1b;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    footer {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 0;
+    }
+    @media (max-width: 600px) {
+      .about-box, .project {
+        flex-direction: column;
+      }
+      .project img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Aarav Rao</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Hello, I am Mahash babu.</h1>
+    <p>I am a Computer Science student who enjoys building clean websites and learning web development.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHjjTOF3smLMsZU5gzxCOP-UlTUQGjWSdPYhiaaqKqYXl4Yr-K9lIcdoUY5hghaY4_5QiWoPwfcW0-7y3skmqZbRXvbtgSuEGRt5Rva2ki4A&s=10" alt="My Photo">
+      <p>I am currently studying B.Tech in Computer Science. I like solving coding problems and creating simple, useful web projects from scratch using HTML and CSS.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_YHdkcRxyZbXlmmzfHUvgGClBgkuqPBg8AX1ujUyiQ&s=10" alt="Project 1">
+      <div>
+        <h3>Student Notes App</h3>
+        <p>A simple web page to organize daily college lecture notes and to-do lists.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+    <div class="project">
